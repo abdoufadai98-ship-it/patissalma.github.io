@@ -1,0 +1,217 @@
+/* تعيين الخطوط الأساسية والإعدادات العامة */
+body {
+    font-family: 'Arial', sans-serif; 
+    margin: 0;
+    padding: 0;
+    /* التحديث: إضافة صورة خلفية الموقع بالكامل */
+    background: url('https://img.freepik.com/free-photo/frame-food-ingredients-baking-gently-pink-pastel-background-cooking-flat-lay-with-copy-space-top-view-baking-concept-flat-lay_127032-2200.jpg?semt=ais_hybrid&w=740&q=80') repeat;
+    background-color: #f8f8f8; /* لون احتياطي */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* التنسيق للروابط */
+a {
+    text-decoration: none;
+    color: #9c27b0; 
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #c950e3;
+}
+
+/* شريط التنقل (الرأس) */
+header {
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 2em;
+    font-weight: bold;
+    color: #d81b60; /* لون وردي جذاب */
+}
+
+nav a {
+    margin-right: 20px;
+    font-weight: 500;
+    color: #555;
+}
+
+/* الأزرار الأساسية */
+.btn-primary, .btn-secondary {
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+}
+
+.btn-primary {
+    background-color: #d81b60; /* الزر الأساسي بلون جذاب */
+    color: white;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #a01546;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* القسم الرئيسي (Hero Section) - الأكثر جاذبية */
+.hero {
+    /* الخلفية الرئيسية (تحافظ على صورة الكيكة) */
+    background: url('https://images.matprat.no/qnpcv6d62j-jumbotron/large/kaker_matprat_2.jpg') center/cover no-repeat;
+    height: 500px; /* ارتفاع مناسب */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.hero::before { /* طبقة شفافة لجعل النص واضحاً */
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4); 
+}
+
+.hero-content {
+    z-index: 1; /* لجعل المحتوى فوق الطبقة الشفافة */
+}
+
+.hero h1 {
+    font-size: 3.5em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero p {
+    font-size: 1.2em;
+}
+
+/* تنسيق الأقسام العامة */
+section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2.5em;
+    color: #d81b60;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+h2::after { /* خط تحت العنوان لجعله أكثر احترافية */
+    content: '';
+    width: 60px;
+    height: 3px;
+    background-color: #f7a072;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -10px;
+}
+
+/* معرض الأعمال (الصور) */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 30px;
+}
+
+.gallery-grid .item {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.gallery-grid .item:hover {
+    transform: translateY(-5px);
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover; 
+}
+
+.gallery-grid p {
+    padding: 15px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* قسم الخدمات */
+.service-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    text-align: right;
+    border-right: 5px solid #d81b60;
+}
+
+.service-card h3 {
+    color: #9c27b0;
+    margin-top: 0;
+}
+
+/* قسم التواصل */
+.contact {
+    background-color: #ffebee; 
+}
+
+.contact-details {
+    font-size: 1.1em;
+    margin-top: 20px;
+}
+
+/* تذييل الصفحة (Footer) */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 0.9em;
+}
+
+.social-links a {
+    color: white;
+    margin-left: 15px;
+}
